@@ -1,0 +1,74 @@
+{
+  "Metadata": {
+    "title": "Rozaan",
+    "description": "Find your scent with Rozaan"
+  },
+  "Hero": {
+    "eyebrow": "A soft scent for every day",
+    "primaryCta": "View Collection",
+    "secondaryCta": "Order Now",
+    "imageAlt": "Minimal background for Rozaan products",
+    "productImageAlt": "Rozaan body care products",
+    "cardTitle": "Choose the scent that feels closest to you",
+    "cardDescription": "From soft jasmine to warm caramel, Rozaan is made for your simple and special moments.",
+    "floatingBadge": "Gift ready",
+    "scroll": "SCROLL",
+    "features": {
+      "soft": "Soft daily care",
+      "minimal": "Minimal & unique",
+      "gift": "Gift ready"
+    }
+  },
+  "FAQ": {
+    "eyebrow": "FAQ",
+    "title": "Good to know before ordering",
+    "description": "Here are answers to the most common questions about Rozaan products, ordering, delivery, and choosing the right scent.",
+    "items": {
+      "howToOrder": {
+        "question": "How can I place an order from Rozaan?",
+        "answer": "You can submit your information through the order section or contact us through the social links at the bottom of the website. After receiving your request, we’ll get in touch to finalize the order."
+      },
+      "deliveryTime": {
+        "question": "How long does delivery take?",
+        "answer": "Preparation and delivery time may vary based on your city and product availability, but orders are usually prepared and shipped as soon as possible."
+      },
+      "productUsage": {
+        "question": "What are Rozaan products suitable for?",
+        "answer": "Rozaan products are designed for daily care, adding a pleasant scent to the skin, and creating a soft, refreshing feeling. For best results, apply them to clean skin."
+      },
+      "scentChoice": {
+        "question": "What if I don’t know which scent suits me?",
+        "answer": "You can read the description of each scent in the scents section. If you’re unsure between a few options, message us through our contact links and we’ll help you choose."
+      },
+      "giftPackaging": {
+        "question": "Can I order Rozaan products as a gift?",
+        "answer": "Yes, Rozaan products are suitable for gifting. When placing your order, you can mention that it’s a gift so the packaging can be prepared with extra care."
+      }
+    }
+  },
+  "Order": {
+    "eyebrow": "Order",
+    "title": "Order your favorite scent",
+    "description": "To order Rozaan products, simply message us through the contact link below. We’ll help you choose the scent, confirm availability, and arrange delivery details.",
+    "primaryCta": "Message to Order",
+    "cardTitle": "A simple ordering process",
+    "cardDescription": "From choosing your scent to arranging delivery, everything is handled through a few simple messages.",
+    "steps": {
+      "message": {
+        "title": "Send a message",
+        "description": "Reach out through the order contact link."
+      },
+      "confirm": {
+        "title": "Confirm your order",
+        "description": "We’ll confirm the product, quantity, and delivery details with you."
+      },
+      "delivery": {
+        "title": "Prepared and delivered",
+        "description": "Your order will be carefully prepared and delivery will be arranged."
+      }
+    }
+  },
+  "Footer": {
+    "copyright": "© {year} Rozaan. All rights reserved."
+  }
+}

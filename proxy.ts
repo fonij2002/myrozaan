@@ -1,11 +1,8 @@
-import { NextResponse } from "next/server";
-import type { NextRequest } from "next/server";
+import createMiddleware from "next-intl/middleware";
+import { routing } from "./i18n/routing";
 
-// This function can be marked `async` if using `await` inside
-export function proxy(request: NextRequest) {
-  return NextResponse.redirect(new URL("/home", request.url));
-}
+export default createMiddleware(routing);
 
 export const config = {
-  matcher: "/about/:path*",
+  matcher: "/((?!api|trpc|_next|_vercel|.*\\..*).*)",
 };
