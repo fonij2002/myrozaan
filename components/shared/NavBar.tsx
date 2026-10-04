@@ -90,7 +90,7 @@ export function NavBar({ links, className }: NavBarProps) {
         fill
         priority
         sizes="112px"
-        className="scale-200 object-contain"
+        className="scale-110 object-contain"
       />
     </Link>
   );
